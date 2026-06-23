@@ -1,0 +1,21 @@
+{
+  "name": "weatherapp",
+  "version": "1.0.0",
+  "description": "This is my weather app ",
+  "keywords": [],
+  "homepage": "https://github.com/AbhishekDwivedii/weather-app#readme",
+  "bugs": {
+    "url": "https://github.com/AbhishekDwivedii/weather-app/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AbhishekDwivedii/weather-app.git"
+  },
+  "license": "ISC",
+  "author": "Abhishek",
+  "type": "commonjs",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
